@@ -22,3 +22,46 @@ Extend the ApplicationUser identity in IdentityModels.cs
 Run a build
 
 In Package Manager console, run: _enable-migrations_ 
+
+`Under review:
+
+Added a custom script under /Migrations/configurations.cs for handling the DateCreated and DateModified default value.
+
+internal class CustomSqlServerMigrationSqlGenerator : SqlServerMigrationSqlGenerator
+	{
+		protected override void Generate(AddColumnOperation addColumnOperation)
+		{
+			SetCreatedUtcColumn(addColumnOperation.Column);
+
+	base.Generate(addColumnOperation);
+	}
+
+	protected override void Generate(CreateTableOperation createTableOperation)
+	{
+		SetCreatedUtcColumn(createTableOperation.Columns);
+
+	base.Generate(createTableOperation);
+	}
+
+	private static void SetCreatedUtcColumn(IEnumerable<ColumnModel> columns)
+	{
+		foreach (var columnModel in columns)
+		{
+			SetCreatedUtcColumn(columnModel);
+		}
+	}
+
+	private static void SetCreatedUtcColumn(PropertyModel column)
+	{
+		if (column.Name == "DateCreated")
+		{
+			column.DefaultValueSql = "GETUTCDATE()";
+		}
+
+	if (column.Name == "DateModified")
+	{
+		column.DefaultValueSql = "GETUTCDATE()";
+	}
+	}
+	}
+`
