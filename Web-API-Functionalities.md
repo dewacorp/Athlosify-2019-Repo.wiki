@@ -150,3 +150,7 @@ Source - https://github.com/WhiteHouse/api-standards
 
 
 
+Large project: see AutoMapper - https://www.youtube.com/watch?v=fXvPmxrrnQY
+
+Simplifying the DTO: https://stackoverflow.com/questions/40562496/how-to-work-with-dtos-in-controller-of-webapi
+
