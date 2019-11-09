@@ -21,4 +21,4 @@ Extend the ApplicationUser identity in IdentityModels.cs
 
 Run a build
 
-Ran: enable-migrations in Package Manager Console
+In Package Manager console, run: _enable-migrations_ 
