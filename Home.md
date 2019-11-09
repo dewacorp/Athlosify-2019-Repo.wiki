@@ -8,13 +8,6 @@ The subject domain of this application is related to the sport, especially golf.
 
 This application has controllers for Web API for handling the Account, Activities and Categories. It also has views in the mobile app for handling the login, logout, sign up, home, about, forgot the password, activity list, activity detail and activity search. 
 
-## Related Pages
-* [[General|1.0 General]]
-* [[Web API Functionalities|2.1 Web API Functionalities]]
-* [[Web API Errors|2.2 Web API Errors]]
-* [[Mobile App Functionalities|3.1 Mobile App Functionalities]]
-* [[Mobile App Errors|3.2 Mobile App Errors]]
-
 ## Challenges:
 * Web API with the soft-delete approach
 * Xamarin Forms using MVVM approach without any framework
@@ -24,6 +17,13 @@ This application has controllers for Web API for handling the Account, Activitie
 
 ## Status:
 * Complete
+
+## Related Pages
+* [[General|1.0 General]]
+* [[Web API Functionalities|2.1 Web API Functionalities]]
+* [[Web API Errors|2.2 Web API Errors]]
+* [[Mobile App Functionalities|3.1 Mobile App Functionalities]]
+* [[Mobile App Errors|3.2 Mobile App Errors]]
 
 ## Technologies:
 * Microsoft .Net Framework 4.7
