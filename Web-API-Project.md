@@ -65,3 +65,36 @@ internal class CustomSqlServerMigrationSqlGenerator : SqlServerMigrationSqlGener
 	}
 	}
 `
+
+Run: add-migration InitialCreate in Package Manager Console
+
+Review the cascadeDelete: True in the database on Contraint. To make it simple, keep away from the cascadeDelete
+
+To avoid this error:
+
+Errors:
+
+Introducing FOREIGN KEY constraint 'FK_dbo.Categories_dbo.AspNetUsers_UserId' on table 'Categories' may cause cycles or multiple cascade paths. Specify ON DELETE NO ACTION or ON UPDATE NO ACTION, or modify other FOREIGN KEY constraints.
+Could not create constraint or index. See previous errors.
+
+
+>>> Edit: _InitialCreate.cs
+
+.ForeignKey("dbo.AspNetUsers", t => t.UserId, cascadeDelete: false)
+
+OR make the Required Off for the Foreqien Key and this will stop the creating cascadeDelete:True
+
+
+In the Package Manager console, run: _update-database _
+
+> Note:
+> This run will create database link in App_Data as well as Migrations folder
+> This process can be redo (add-migration InitialCreate and update-database) once this database deleted AND migrations ?  deleted (xxxx_InitialCreate.cs)
+
+
+Once all the database tables created ie. ASPNetxxx, create a controller for specific model by using Web API 2 Controller with actions using EntityFramework
+
+> Note: 
+>
+> This will created an entry for in the IdentityModels.cs
+> public System.Data.Entity.DbSet<Athlosify.Models.Activity> Activities { get; set; }
