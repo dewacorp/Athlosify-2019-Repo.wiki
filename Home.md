@@ -15,25 +15,25 @@ This application has controllers for Web API for handling the Account, Activitie
 * [[Mobile App Functionalities|3.1 Mobile App Functionalities]]
 * [[Mobile App Errors|3.2 Mobile App Errors]]
 
-### Challenges:
+## Challenges:
 * Web API with the soft-delete approach
 * Xamarin Forms using MVVM approach without any framework
 
-### Version:
+## Version:
 * 1.1 (2019)
 
-### Status:
+## Status:
 * Complete
 
-### Technologies:
+## Technologies:
 * Microsoft .Net Framework 4.7
 * Microsoft SQL Server
 * Microsoft Xamarin Forms
 
-### Patterns:
+## Patterns:
 * MVVM
 
-### Dependencies:
+## Dependencies:
 * AutoMapper
 * CommonServiceLocator
 * FluentValidation
@@ -42,7 +42,7 @@ This application has controllers for Web API for handling the Account, Activitie
 * WebApi.Output.Cache
 * Xamarin.Forms
 
-### Contributors:
+## Contributors:
 * Valdy
 * Jeff Morgan
 * Arki Valdy
