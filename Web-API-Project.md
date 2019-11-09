@@ -66,7 +66,7 @@ internal class CustomSqlServerMigrationSqlGenerator : SqlServerMigrationSqlGener
 	}
 `
 
-Run: add-migration InitialCreate in Package Manager Console
+In the Package Manager, run: add-migration InitialCreate
 
 Review the cascadeDelete: True in the database on Contraint. To make it simple, keep away from the cascadeDelete
 
