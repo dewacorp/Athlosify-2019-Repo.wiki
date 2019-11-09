@@ -98,3 +98,12 @@ Once all the database tables created ie. ASPNetxxx, create a controller for spec
 >
 > This will created an entry for in the IdentityModels.cs
 > public System.Data.Entity.DbSet<Athlosify.Models.Activity> Activities { get; set; }
+
+## Attach Database Issue
+
+Cannot attach the file *.mdf as database
+
+**Solution**
+
+Remove InitialCatalog property from the Web.Config.
+https://stackoverflow.com/questions/17012839/cannot-attach-the-file-mdf-as-database/17031891
