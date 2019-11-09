@@ -99,3 +99,50 @@ Once all the database tables created ie. ASPNetxxx, create a controller for spec
 > This will created an entry for in the IdentityModels.cs
 > public System.Data.Entity.DbSet<Athlosify.Models.Activity> Activities { get; set; }
 
+## SaveChanges
+
+Best way to override SaveChanges: https://stackoverflow.com/questions/26908301/best-way-to-override-savechanges/26908556
+
+How to set created date and Modified Date to enitites in DB first approach
+
+From <https://stackoverflow.com/questions/37285948/how-to-set-created-date-and-modified-date-to-enitites-in-db-first-approach> 
+
+## Cache
+
+Get a Nuget package for Strathweb.CacheOutput.WebApi2 version 0.11.0
+
+Apply in to each controller that need to have a cache: [CacheOutput(ClientTimeSpan = 60, ServerTimeSpan = 60)]
+
+## User Authentication and Access Token
+
+In the Postman, 
+
+To authenticate:
+
+Type: Post
+URL: localhost:7898/Token
+Body: x-www-form-urlencoded
+Key:
+	• username
+	• Password
+	• Grant_type = password
+
+Returned with:
+	• Access token
+	• Token_type: bearer
+
+To use:
+
+Type: Get
+URL: localhost:7898/api/Activities
+Headers: 
+	• Authorization: bearer [enter the access token] 
+
+## Sort Handling
+
+Source: https://www.itorian.com/2015/12/sorting-in-webapi-generic-way-to-apply.html
+
+Data Transfer Objects (DTO)
+
+
+
