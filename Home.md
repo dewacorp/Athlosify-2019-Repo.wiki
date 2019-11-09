@@ -4,12 +4,15 @@ Welcome to the Athlosify 2019 Wiki
 
 This application called Athlosify 2019 is an experimental application initiated by DewaCorp's Team and contributors to create a basic application to solve new challenges in the client applications including the iOS mobile app, Android mobile app and website client plus a backend application including Web API.
 
-The subject domain of this application is related to golf activities. It covers a basic CRUD such as listing, detailing, creating new, editing and deleting the activity as well activity category.
+The subject domain of this application is related to the sport, especially golf. It covers a basic CRUD such as listing, detailing, creating new, editing and deleting the activity as well activity category.
 
 This application has controllers for Web API for handling the Account, Activities and Categories. It also has views in the mobile app for handling the login, logout, sign up, home, about, forgot the password, activity list, activity detail and activity search. 
 
+## Related Pages
+* [[Link Text|1.0 General]]
+
 ### Challenges:
-* Web API with soft delete approach
+* Web API with the soft-delete approach
 * Xamarin Forms using MVVM approach without any framework
 
 ### Version:
