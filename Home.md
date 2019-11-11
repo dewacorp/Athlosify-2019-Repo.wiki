@@ -18,13 +18,6 @@ This application has controllers for Web API for handling the Account, Activitie
 ## Status:
 * Complete
 
-## Related Pages
-* [[General|1.0 General]]
-* [[Web API Functionalities|2.1 Web API Functionalities]]
-* [[Web API Errors|2.2 Web API Errors]]
-* [[Mobile App Functionalities|3.1 Mobile App Functionalities]]
-* [[Mobile App Errors|3.2 Mobile App Errors]]
-
 ## Technologies:
 * Microsoft .Net Framework 4.7
 * Microsoft SQL Server
